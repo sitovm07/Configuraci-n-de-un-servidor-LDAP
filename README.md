@@ -1,0 +1,1 @@
+Práctica configuración de un servidor con LDAP, en la entrada al repositorio está un documento con las capturas de pantalla y dentro de las carpetas esta el apartado de documentación.md pedido expresamente en la práctica con la documentación general
